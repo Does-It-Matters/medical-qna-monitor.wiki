@@ -1,8 +1,5 @@
-Welcome to the medical-qna-monitor wiki!
+# Wiki Navigator!
 
-### 목적
-- 시스템 자원 전송
-- 로그 수집, 전송
-
-### 도전 과제
-- 효율적 데이터 스트림 송신
+## 도전 과제!
+### [[1. 요구 사항 분석 |01. Requirement Analysis]]
+- [x] CPU 통계에 대한 더미 데이터 전송 [[go!|01_001. CPU 통계에 대한 더미 데이터 전송]] - (24.07.25. ~ 24.09.21.)
